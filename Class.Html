@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2> Javascript classes</h2>
+    <p>How to use the Javascript class</p>
+    <p id="student1"></p>
+    <p id="student2"></p>
+    <script>
+        class student {
+            constructor(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+            age() {
+                let date = new Date();
+                return date.getFullYear() - this.year;
+
+            }
+        }
+student1=new student("Neha" , 2014);
+document.getElementById("student1").innerHTML=
+"My name is" + student1.name + ".I born in" + student1.year + ".and my age is" + student1.age();
+
+student2= new student("Meera" , 1981);
+document.getElementById("student2").innerHTML=
+"My name is" + student2.name + ".I born in" + student2.year + ".and my age is" + student2.age();
+
+    </script>
+</body>
+
+</html>
